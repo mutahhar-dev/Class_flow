@@ -1,0 +1,188 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply m-0 font-sans bg-slate-50 text-slate-900;
+}
+
+a {
+  @apply text-inherit no-underline;
+}
+
+img {
+  @apply max-w-full block;
+}
+
+/* Reusable layout & UI primitives built on Tailwind (replacing old vanilla CSS) */
+
+.page {
+  @apply max-w-6xl mx-auto;
+}
+
+.page-header {
+  @apply flex items-center justify-between mb-5 gap-3;
+}
+
+.page-title {
+  @apply text-xl font-semibold;
+}
+
+.page-subtitle {
+  @apply text-xs text-slate-500;
+}
+
+.pill {
+  @apply inline-flex items-center rounded-full bg-blue-50 text-blue-700 text-xs px-3 py-1;
+}
+
+.grid-2 {
+  @apply grid-cols-1 md:grid-cols-2;
+}
+
+.grid-3 {
+  @apply grid-cols-1 md:grid-cols-3 gap-4;
+}
+
+.grid-4 {
+  @apply grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-md border border-slate-200 px-4 py-4;
+}
+
+.card-header {
+  @apply flex items-center justify-between mb-2 gap-3;
+}
+
+.card-title {
+  @apply text-sm font-semibold;
+}
+
+.card-subtitle {
+  @apply text-xs text-slate-500;
+}
+
+.muted {
+  @apply text-xs text-slate-500;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full text-sm px-4 py-2;
+}
+
+.btn-primary {
+  @apply bg-gradient-to-r from-blue-600 to-indigo-600 text-white shadow-sm;
+}
+
+.btn-outline {
+  @apply border border-blue-100 text-blue-700 bg-white;
+}
+
+.btn-ghost {
+  @apply text-slate-500;
+}
+
+.table {
+  @apply w-full border-collapse text-xs;
+}
+
+.table th,
+.table td {
+  @apply px-2 py-1.5 text-left align-top;
+}
+
+.table th {
+  @apply font-semibold text-slate-500 border-b border-slate-200;
+}
+
+.table tr:nth-child(even) td {
+  @apply bg-slate-50;
+}
+
+.badge {
+  @apply text-[11px] px-2 py-1 rounded-full;
+}
+
+.badge-success {
+  @apply bg-emerald-50 text-emerald-700;
+}
+
+.badge-warning {
+  @apply bg-amber-50 text-amber-700;
+}
+
+.badge-danger {
+  @apply bg-rose-50 text-rose-700;
+}
+
+.tabs {
+  @apply inline-flex items-center gap-1 bg-slate-200 rounded-full p-1 mb-3;
+}
+
+.tab {
+  @apply px-3 py-1 text-xs rounded-full text-slate-600;
+}
+
+.tab.active {
+  @apply bg-white text-slate-900;
+}
+
+.pill-label {
+  @apply text-[11px] uppercase tracking-[0.16em] text-slate-500;
+}
+
+.two-column {
+  @apply grid gap-4 md:grid-cols-[1.7fr,1.2fr];
+}
+
+.pill-small {
+  @apply inline-flex items-center rounded-full border border-slate-200 bg-white text-[11px] px-2 py-1;
+}
+
+.pill-row {
+  @apply flex flex-wrap gap-2 mt-1;
+}
+
+.list-plain {
+  @apply list-none m-0 p-0;
+}
+
+.list-plain li + li {
+  @apply mt-1;
+}
+
+.highlight {
+  @apply text-blue-700 font-medium;
+}
+
+.metric-large {
+  @apply text-2xl font-bold;
+}
+
+.login-wrapper {
+  @apply max-w-md mx-auto mt-10;
+}
+
+.input-group {
+  @apply flex flex-col gap-1 mb-3;
+}
+
+.input-label {
+  @apply text-sm;
+}
+
+.input-control {
+  @apply rounded-full border border-slate-200 px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/60;
+}
+
+.pill-list {
+  @apply flex flex-wrap gap-1.5;
+}
+
+.tag {
+  @apply text-[11px] px-2 py-1 rounded-full bg-blue-50 text-blue-700;
+}
+
+
